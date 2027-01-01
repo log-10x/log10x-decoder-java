@@ -1,5 +1,6 @@
 name: Publish CLI to Maven Central
 
+# Publish core first: this build reads core from Maven Central.
 on:
   push:
     tags: ['v*-cli']
