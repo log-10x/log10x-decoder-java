@@ -3,7 +3,7 @@
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Maven Central](https://img.shields.io/maven-central/v/com.log10x/log10x-decoder-core.svg)](https://central.sonatype.com/artifact/com.log10x/log10x-decoder-core)
 
-Java library and command-line tool that decode [Log10x compact log events](https://doc.log10x.com/run/transform/#encoding) back to their original text.
+Java library and command-line tool that decode [Log10x compact log events](https://doc.log10x.com/run/transform/#compact) back to their original text.
 
 ## Modules
 
@@ -74,24 +74,24 @@ For lines written as `~hash,value,value`, add `-p '~' -d comma`.
 ### Build
 
 ```bash
-./gradlew build
+./gradlew -Pbuild_type=debug build
 ```
 
 ### Build fat JAR (CLI)
 
 ```bash
-./gradlew :log10x-decoder-cli:shadowJar
+./gradlew -Pbuild_type=debug :log10x-decoder-cli:shadowJar
 ```
 
 ### Build native image (requires GraalVM)
 
 ```bash
-./gradlew :log10x-decoder-cli:nativeImage
+./gradlew -Pbuild_type=debug :log10x-decoder-cli:nativeImage
 ```
 
 ## Documentation
 
-- [Encoding and decoding](https://doc.log10x.com/run/transform/#encoding)
+- [Encoding and decoding](https://doc.log10x.com/run/transform/#compact)
 - [Log10x documentation](https://doc.log10x.com)
 - JavaScript: [log10x-decoder-js](https://github.com/log-10x/log10x-decoder-js)
 
